@@ -375,55 +375,6 @@ F<!DOCTYPE html>
             These terms are governed by the laws of India. For any disputes or inquiries, reach out to Sensora Labs at <a href="mailto:sensoralabs@gmail.com" class="text-saffron font-medium hover:underline">sensoralabs@gmail.com</a>.
           </p>
         </div>
-      </div>
-
-      <!-- ========================================== -->
-      <!-- TAB 3: GITHUB PAGES HOSTING GUIDE -->
-      <!-- ========================================== -->
-      <div id="content-github" class="hidden space-y-6 text-sm text-textDark leading-relaxed">
-        <div class="border-b border-gray-100 pb-4">
-          <span class="text-xs font-bold text-saffron uppercase tracking-wider">Step-by-Step Tutorial</span>
-          <h2 class="text-2xl font-bold text-textDark mt-1">GitHub Pages Par Ye File Live Kaise Karein</h2>
-          <p class="text-xs text-textMuted mt-1">Google Play Console me Privacy Policy URL daalne ke liye 3 minute ka setup.</p>
-        </div>
-
-        <div class="space-y-4">
-          <div class="p-4 rounded-2xl bg-orange-50 border border-orange-200">
-            <h4 class="font-bold text-saffron-dark text-sm">Step 1: GitHub Par New Repository Banayein</h4>
-            <p class="text-xs text-textMuted mt-1">
-              GitHub.com par jaayein -> <strong>New Repository</strong> par click karein.<br>
-              Repository Name rakhein: <code class="bg-white px-1.5 py-0.5 rounded text-textDark font-semibold">shubh-privacy</code> (ya apni marzi ka naam).<br>
-              Isko <strong>Public</strong> select karein aur <strong>Create repository</strong> daba dein.
-            </p>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-orange-50 border border-orange-200">
-            <h4 class="font-bold text-saffron-dark text-sm">Step 2: Yeh index.html File Upload Karein</h4>
-            <p class="text-xs text-textMuted mt-1">
-              Repository khulkar <strong>Add file > Upload files</strong> par click karein.<br>
-              Is poori file ko <code class="bg-white px-1.5 py-0.5 rounded text-textDark font-semibold">index.html</code> naam se upload karke <strong>Commit changes</strong> kar dein.
-            </p>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-orange-50 border border-orange-200">
-            <h4 class="font-bold text-saffron-dark text-sm">Step 3: GitHub Pages Enable Karein</h4>
-            <p class="text-xs text-textMuted mt-1">
-              Repository ke <strong>Settings</strong> tab me jaayein.<br>
-              Left sidebar me <strong>Pages</strong> par click karein.<br>
-              <strong>Branch</strong> me <code class="bg-white px-1.5 py-0.5 rounded text-textDark font-semibold">main</code> (ya master) select karein aur folder <code class="bg-white px-1.5 py-0.5 rounded text-textDark font-semibold">/ (root)</code> chunein, fir <strong>Save</strong> karein.
-            </p>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
-            <h4 class="font-bold text-emerald-900 text-sm">Step 4: Play Console Me URL Daalein</h4>
-            <p class="text-xs text-emerald-800 mt-1">
-              1 minute me aapka page live ho jayega: <br>
-              <code class="bg-white px-2 py-1 rounded text-emerald-950 font-mono text-xs block mt-1">https://&lt;your-username&gt;.github.io/shubh-privacy/</code>
-              Google Play Console ke <strong>App Content > Privacy Policy</strong> me yahi link paste kar dein!
-            </p>
-          </div>
-        </div>
-      </div>
 
     </div>
   </section>
@@ -452,7 +403,7 @@ F<!DOCTYPE html>
 
   <script>
     function switchTab(tabKey) {
-      const tabs = ['privacy', 'terms', 'github'];
+      const tabs = ['privacy', 'terms'];
       
       tabs.forEach(key => {
         const content = document.getElementById(`content-${key}`);
@@ -486,8 +437,6 @@ F<!DOCTYPE html>
       const hash = window.location.hash.replace('#', '');
       if (hash === 'terms') {
         switchTab('terms');
-      } else if (hash === 'github') {
-        switchTab('github');
       } else {
         switchTab('privacy');
       }
